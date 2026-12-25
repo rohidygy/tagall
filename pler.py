@@ -52,7 +52,7 @@ def _require_env(name: str) -> str:
 API_ID = int(_require_env("API_ID"))
 API_HASH = _require_env("API_HASH")
 BOT_TOKEN = _require_env("BOT_TOKEN")
-OWNER_ID = int(os.environ.get("OWNER_ID", "1492743978"))  # Super Admin / Pemilik Utama
+OWNER_ID = int(os.environ.get("OWNER_ID", "1237659307"))  # Super Admin / Pemilik Utama
 IMGBB_KEY = os.environ.get("IMGBB_KEY", "")
 
 BASE_WEBAPP_URL = "https://rohidygy.github.io/tagall/"
